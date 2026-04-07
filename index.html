@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brutărie Patiserie Tuana — Timișoara | Proaspăt din cuptor</title>
+  <meta name="description" content="Brutărie și patiserie artizanală în Timișoara. Pâine, covrigi, pizza, prăjituri proaspete în fiecare zi de la ora 05:00. Strada Orșova 15.">
+  <meta property="og:title" content="Brutărie Patiserie Tuana — Timișoara">
+  <meta property="og:description" content="Proaspăt din cuptor, în fiecare dimineață. Pâine, patiserie, pizza, covrigi.">
+  <meta property="og:image" content="assets/brutarie-exterior.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="assets/logo.png" alt="Tuana Logo">
+        <span>Tuana</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">Acasă</a></li>
+        <li><a href="menu.html">Meniu</a></li>
+        <li><a href="#despre">Despre</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="tel:0770315617" class="nav-cta">Comandă</a>
+      <button class="hamburger" id="hamburger" aria-label="Meniu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- S1: HERO -->
+  <section class="hero" id="hero">
+    <video class="hero-video" autoplay loop muted playsinline>
+      <source src="assets/home-patiserie.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Proaspăt din cuptor,<br>în fiecare dimineață</h1>
+      <p class="hero-subtitle">Brutărie · Patiserie · Timișoara</p>
+      <p class="hero-hours">Deschiși de la ora <strong>05:00</strong></p>
+      <div class="hero-buttons">
+        <a href="tel:0770315617" class="btn btn-primary">Comandă acum</a>
+        <a href="menu.html" class="btn btn-secondary">Vezi meniul</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 13l5 5 5-5M7 7l5 5 5-5"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- S2: BEST SELLERS -->
+  <section class="bestsellers" id="bestsellers">
+    <h2 class="section-title reveal">Cele mai iubite</h2>
+    <div class="carousel reveal">
+      <button class="carousel-arrow carousel-arrow--left" aria-label="Anterior">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M15 18l-6-6 6-6"/>
+        </svg>
+      </button>
+      <div class="carousel-track">
+        <!-- Slide 1: Croasant -->
+        <div class="carousel-slide active" data-index="0">
+          <video class="slide-video" muted playsinline preload="auto">
+            <source src="assets/corn.mp4" type="video/mp4">
+          </video>
+          <div class="slide-overlay">
+            <h3 class="slide-name">Croasant</h3>
+            <p class="slide-desc">Aluat franțuzesc, umplutură de ciocolată belgiană · <span class="slide-price">10 RON</span></p>
+          </div>
+        </div>
+        <!-- Slide 2: Pizza -->
+        <div class="carousel-slide" data-index="1">
+          <video class="slide-video" muted playsinline preload="auto">
+            <source src="assets/pizza.mp4" type="video/mp4">
+          </video>
+          <div class="slide-overlay">
+            <h3 class="slide-name">Pizza</h3>
+            <p class="slide-desc">Blat subțire pe vatră, salam picant și măsline · <span class="slide-price">25 RON</span></p>
+          </div>
+        </div>
+        <!-- Slide 3: Covrig -->
+        <div class="carousel-slide" data-index="2">
+          <video class="slide-video" muted playsinline preload="auto">
+            <source src="assets/covrig.mp4" type="video/mp4">
+          </video>
+          <div class="slide-overlay">
+            <h3 class="slide-name">Covrig</h3>
+            <p class="slide-desc">Proaspăt, crocant la exterior, moale la interior · <span class="slide-price">1 RON</span></p>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-arrow carousel-arrow--right" aria-label="Următor">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M9 18l6-6-6-6"/>
+        </svg>
+      </button>
+      <div class="carousel-dots">
+        <button class="dot active" data-index="0" aria-label="Slide 1"></button>
+        <button class="dot" data-index="1" aria-label="Slide 2"></button>
+        <button class="dot" data-index="2" aria-label="Slide 3"></button>
+      </div>
+    </div>
+    <div class="bestsellers-cta reveal">
+      <a href="menu.html" class="btn btn-secondary">Vezi tot meniul →</a>
+    </div>
+  </section>
+
+  <!-- S3: RECENZII -->
+  <section class="recenzii" id="recenzii">
+    <!-- Decorative bakery elements -->
+    <div class="recenzii-decor recenzii-decor--1"></div>
+    <div class="recenzii-decor recenzii-decor--2"></div>
+    <div class="recenzii-decor recenzii-decor--3"></div>
+
+    <div class="recenzii-header reveal-scale">
+      <div class="rating-big">
+        <span class="rating-stars">★★★★★</span>
+        <span class="rating-number">4.6 / 5</span>
+      </div>
+      <p class="rating-sub">Bazat pe <strong>108</strong> recenzii Google</p>
+      <div class="badge-firma-aur">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="#C46A1F"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <span>Firma de Aur 2025</span>
+      </div>
+    </div>
+
+    <div class="recenzii-marquee">
+      <div class="recenzii-track">
+        <!-- Set 1 -->
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Produse mereu proaspete și de bună calitate la un preț foarte bun. Recomand cu încredere!"</p>
+          <span class="review-author">Cătălin B.</span>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Cel mai bun covrig din Timișoara! Mereu cald, mereu proaspăt. Trec pe aici în fiecare dimineață."</p>
+          <span class="review-author">Maria D.</span>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Atmosferă caldă și primitoare. Personalul e foarte amabil, iar produsele sunt de nota 10."</p>
+          <span class="review-author">Andrei P.</span>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Pizza de aici e surprinzător de bună pentru o brutărie! Blat subțire, ingrediente proaspete."</p>
+          <span class="review-author">Elena S.</span>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Pâinea lor e altceva. O cumpăr de aici de 2 ani și n-am fost dezamăgit niciodată."</p>
+          <span class="review-author">Florin M.</span>
+        </div>
+        <!-- Set 2 (duplicate for seamless marquee) -->
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Produse mereu proaspete și de bună calitate la un preț foarte bun. Recomand cu încredere!"</p>
+          <span class="review-author">Cătălin B.</span>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Cel mai bun covrig din Timișoara! Mereu cald, mereu proaspăt. Trec pe aici în fiecare dimineață."</p>
+          <span class="review-author">Maria D.</span>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Atmosferă caldă și primitoare. Personalul e foarte amabil, iar produsele sunt de nota 10."</p>
+          <span class="review-author">Andrei P.</span>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Pizza de aici e surprinzător de bună pentru o brutărie! Blat subțire, ingrediente proaspete."</p>
+          <span class="review-author">Elena S.</span>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Pâinea lor e altceva. O cumpăr de aici de 2 ani și n-am fost dezamăgit niciodată."</p>
+          <span class="review-author">Florin M.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4: DESPRE NOI -->
+  <section class="despre" id="despre">
+    <div class="despre-container">
+      <div class="despre-text reveal-left">
+        <div class="despre-header">
+          <span class="despre-year">Din 2021 · Timișoara</span>
+          <h2>Povestea<br>noastră</h2>
+        </div>
+        <p>Totul a început cu un cuptor, un aluat și dorința de a face pâine așa cum se făcea odată. În 2021, pe Strada Orșova, am deschis ușile brutăriei Tuana — un loc mic, cald, cu miros de pâine proaspătă încă de la răsărit.</p>
+        <p>În fiecare dimineață, de la <strong>ora 5</strong>, cuptoarele sunt aprinse. Aluatul se frământă cu răbdare, covrigii se modelează unul câte unul, iar primii covrigi calzi ajung pe tejghea înainte ca orașul să se trezească.</p>
+        <p>Nu am crescut repede. Am crescut bine. Cu ingrediente alese, cu rețete pe care le-am perfecționat zi de zi, și cu respectul pentru fiecare client care ne trece pragul.</p>
+        <div class="despre-badge">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="#C46A1F"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <span>Laureați <strong>Firma de Aur 2025</strong></span>
+        </div>
+      </div>
+      <div class="despre-image reveal-right">
+        <img src="assets/brutarie-exterior.png" alt="Brutărie Patiserie Tuana — Exterior" loading="lazy">
+      </div>
+    </div>
+
+    <!-- Vertical scrolling product columns on edges -->
+    <div class="despre-scroll-left">
+      <div class="despre-scroll-track despre-scroll-down">
+        <span>Pâine</span><span>Patiserie</span><span>Cozonac</span><span>Plăcinte</span><span>Covrigi</span><span>Brioșe</span><span>Prăjituri</span><span>Tartete</span><span>Torturi</span><span>Cafea</span><span>Pizza</span><span>Strudel</span>
+        <span>Pâine</span><span>Patiserie</span><span>Cozonac</span><span>Plăcinte</span><span>Covrigi</span><span>Brioșe</span><span>Prăjituri</span><span>Tartete</span><span>Torturi</span><span>Cafea</span><span>Pizza</span><span>Strudel</span>
+      </div>
+    </div>
+    <div class="despre-scroll-right">
+      <div class="despre-scroll-track despre-scroll-up">
+        <span>Pâine</span><span>Patiserie</span><span>Cozonac</span><span>Plăcinte</span><span>Covrigi</span><span>Brioșe</span><span>Prăjituri</span><span>Tartete</span><span>Torturi</span><span>Cafea</span><span>Pizza</span><span>Strudel</span>
+        <span>Pâine</span><span>Patiserie</span><span>Cozonac</span><span>Plăcinte</span><span>Covrigi</span><span>Brioșe</span><span>Prăjituri</span><span>Tartete</span><span>Torturi</span><span>Cafea</span><span>Pizza</span><span>Strudel</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5: LOCAȚII & CONTACT -->
+  <section class="contact" id="contact">
+    <h2 class="section-title reveal">Unde ne găsești</h2>
+    <p class="contact-subtitle reveal reveal-delay-1">Două locații în Timișoara — te așteptăm cu produse proaspete în fiecare zi.</p>
+
+    <div class="contact-layout">
+      <!-- Left: Locations stacked -->
+      <div class="locations-col reveal-left">
+        <div class="location-card">
+          <div class="location-header">
+            <div class="location-pin">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <h3>Strada Orșova 15</h3>
+              <span class="location-address">300254 Timișoara</span>
+            </div>
+            <a href="https://maps.google.com/?q=Brutarie+Patiserie+Tuana+Strada+Orsova+15+Timisoara" target="_blank" class="location-link">Navigare</a>
+          </div>
+          <div class="location-map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2784.5!2d21.22!3d45.74!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zBrutarie+Patiserie+Tuana+Timisoara!5e0!3m2!1sro!2sro!4v1" width="100%" height="180" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+        </div>
+
+        <div class="location-card">
+          <div class="location-header">
+            <div class="location-pin">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <h3>Strada Liege 28</h3>
+              <span class="location-address">300636 Timișoara</span>
+            </div>
+            <a href="https://maps.google.com/?q=Brutarie+Patiserie+Tuana+Strada+Liege+28+Timisoara" target="_blank" class="location-link">Navigare</a>
+          </div>
+          <div class="location-map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2784.5!2d21.22!3d45.74!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zBrutarie+Patiserie+Tuana+Strada+Liege!5e0!3m2!1sro!2sro!4v1" width="100%" height="180" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Program + Contact -->
+      <div class="info-col reveal-right">
+        <div class="program-card">
+          <h4>Program</h4>
+          <table>
+            <tr><td>Luni – Vineri</td><td>05:00 – 22:00</td></tr>
+            <tr><td>Sâmbătă</td><td>06:00 – 22:00</td></tr>
+            <tr><td>Duminică</td><td>06:00 – 15:00</td></tr>
+          </table>
+          <p class="program-note">* Vinerea Mare — programul poate diferi</p>
+          <div class="contact-status" id="openStatus"></div>
+        </div>
+
+        <div class="contact-actions">
+          <a href="tel:0770315617" class="btn-contact">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            0770 315 617
+          </a>
+          <a href="https://wa.me/40770315617?text=Bună%20ziua!%20Aș%20dori%20să%20fac%20o%20comandă." class="btn-contact btn-contact--wa">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp
+          </a>
+          <a href="https://www.facebook.com/people/Brutarie-patiserie-TUANA/100083492075377/" target="_blank" class="btn-contact btn-contact--fb">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            Facebook
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="Tuana" class="footer-logo">
+        <p>Brutărie Patiserie Tuana</p>
+      </div>
+      <div class="footer-info">
+        <p>Strada Orșova 15, Timișoara</p>
+        <p>Strada Liege 28, Timișoara</p>
+        <p><a href="tel:0770315617">0770 315 617</a></p>
+      </div>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/people/Brutarie-patiserie-TUANA/100083492075377/" target="_blank" aria-label="Facebook">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Brutărie Patiserie Tuana. Toate drepturile rezervate.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
